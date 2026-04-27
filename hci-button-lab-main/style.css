@@ -1,0 +1,99 @@
+/* Quantum Dark Theme */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Fira Code', 'Courier New', monospace; /* Monospace for lab feel */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle at center, #1a1a2e 0%, #050505 100%);
+    color: #00f2ff;
+}
+
+.container {
+    text-align: center;
+    background: rgba(10, 10, 15, 0.8);
+    padding: 3rem;
+    border-radius: 4px; /* Sharp corners for technical look */
+    border: 1px solid #00f2ff;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.15), inset 0 0 10px rgba(0, 242, 255, 0.1);
+    backdrop-filter: blur(10px);
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+p {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+
+/* Cyber Button Styles */
+.btn-primary {
+    padding: 12px 30px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #050505;
+    background: #00f2ff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%); /* Angled edges */
+}
+
+.btn-primary:hover {
+    background: #fff;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+    transform: scale(1.05);
+}
+
+.btn-primary.pressed {
+    background: #ff0055 !important; /* Warning pink */
+    box-shadow: 0 0 20px #ff0055;
+    transform: scale(0.95);
+}
+
+.btn-primary:disabled {
+    background: #222 !important;
+    color: #444;
+    cursor: not-allowed;
+    box-shadow: none;
+    clip-path: none;
+}
+
+/* Status Box - Terminal Look */
+.status-box {
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #000;
+    border-left: 4px solid #00f2ff;
+    border-radius: 0;
+    color: #00f2ff;
+    font-family: monospace;
+    text-align: left;
+}
+
+.status-label {
+    font-size: 0.7rem;
+    color: #00f2ff;
+    opacity: 0.6;
+    margin-bottom: 5px;
+}
